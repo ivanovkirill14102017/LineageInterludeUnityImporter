@@ -1,0 +1,20 @@
+{
+  "name": "BuilderDomain",
+  "rootNamespace": "",
+  "references": [
+    "RuntimeCore",
+    "PresentationRuntime",
+    "AdapterDomain"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
